@@ -1,0 +1,21 @@
+{
+  "pair_id": "salman-pair3",
+  "domain": "computer science (large language models)",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, William Fedus",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.48550/arXiv.2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://doi.org/10.48550/arXiv.2304.15004"
+  },
+  "conflicting_claim": "Large language models show emergent abilities: abilities that are absent in smaller models and appear sharply and unpredictably once models reach a certain scale.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 2: defines an ability as emergent if it is not present in smaller models but is present in larger models. Section 3, Figure 2: eight few-shot tasks (e.g. arithmetic, MMLU) where performance stays near random until a certain scale and then rises sharply. Section 4, Figure 3 and Table 1: augmented prompting methods such as chain-of-thought only help above a certain scale, with the emergence scale listed per ability.",
+  "evidence_b": "Section 2, Figure 2: a simple model shows that a smooth improvement in per-token loss looks like a sudden jump when measured with nonlinear or discontinuous metrics such as exact-match accuracy. Section 3, Figures 3-4: for InstructGPT/GPT-3 arithmetic, the sharp jump disappears with continuous metrics (token edit distance) or with more test data. Section 4, Figures 5-6: in BIG-Bench, apparent emergence occurs under at most 5 of 39 metrics, and changing the metric removes it for LaMDA. Section 5: emergence is induced in vision networks by choosing a sharp metric.",
+  "explanation": "Paper A reports that some abilities of large language models appear abruptly and unpredictably at a certain model scale. Paper B analyses the same kind of model outputs and argues that the sudden jumps are created by the evaluation method: nonlinear or discontinuous metrics such as exact-match accuracy turn smooth improvements into apparent jumps, while continuous metrics or larger test sets show gradual, predictable gains. The disagreement therefore comes from the choice of metrics and statistics used to measure performance, not from different model behaviour."
+}

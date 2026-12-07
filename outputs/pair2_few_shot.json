@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Attention weights in neural NLP models provide meaningful explanations for model predictions.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A argues that attention weights do not serve as reliable explanations because they are uncorrelated with gradient-based feature importance and different distributions yield equivalent predictions. Paper B challenges these assumptions and methods, proposing alternative diagnostic tests and adversarial training protocols to show that attention can indeed be meaningful when evaluated properly. The disagreement stems from differences in how feature importance, adversarial robustness, and the definition of explanation are tested and interpreted."
+}

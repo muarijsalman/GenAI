@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that emergent abilities are a fundamental and unpredictable consequence of scaling large language models, whereas Paper B claims that these emergent abilities are a mirage caused by the choice of nonlinear or discontinuous evaluation metrics.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A observes sudden capability jumps in larger models and infers a fundamental shift in model behavior driven by scale. Paper B re-analyzes model outputs and demonstrates that the appearance of these sharp, unpredictable transitions depends entirely on the researcher's use of nonlinear or discontinuous metrics, showing smooth performance improvements when linear or continuous metrics are used instead. Thus, the disagreement stems from how metric selection shapes the interpretation of scaling results."
+}

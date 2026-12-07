@@ -1,0 +1,21 @@
+{
+  "pair_id": "salman-pair2",
+  "domain": "computer science (natural language processing, interpretability)",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.48550/arXiv.1902.10186"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://doi.org/10.18653/v1/D19-1002"
+  },
+  "conflicting_claim": "Attention weights in neural NLP models (RNN classifiers with attention) do not provide meaningful explanations of the model's predictions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 4.1, Table 2 and Figures 2-4: attention weights correlate only weakly with gradient-based and leave-one-out feature importance (Kendall tau). Section 4.2, Figures 6-8: randomly permuted attention and adversarially constructed attention distributions that differ strongly from the original (high JS divergence) leave the prediction almost unchanged.",
+  "evidence_b": "Section 2.1: argues that attention is 'an explanation, not the explanation' and that swapping in attention distributions per instance detaches them from the trained model. Section 3.2, Table 2: on several datasets uniform attention performs about as well as learned attention, so those tasks cannot test explainability. Section 3.4 and Section 4, Tables 3-4: when a separately trained adversarial attention model is used as a guide for a simple MLP, it performs much worse than the original attention weights. Section 5: explanation can mean faithful or merely plausible.",
+  "explanation": "Paper A concludes that attention is not explanation because attention weights correlate weakly with other importance measures and very different attention distributions can produce the same prediction. Paper B does not dispute most of these measurements but argues that the conclusion depends on what counts as an explanation: an explanation need not be unique or exclusive, and per-instance adversarial attention that is detached from the trained model is not a valid alternative. With its own tests (uniform baseline, seed variance, a diagnostic MLP and an end-to-end adversary) it finds that learned attention carries useful information, so the disagreement comes mainly from different definitions of explanation and different test designs rather than opposite raw results."
+}

@@ -1,0 +1,21 @@
+{
+  "pair_id": "salman-pair1",
+  "domain": "computer science (recommender systems)",
+  "paper_a": {
+    "title": "Neural Collaborative Filtering",
+    "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+    "year": 2017,
+    "doi_or_url": "https://doi.org/10.1145/3038912.3052569"
+  },
+  "paper_b": {
+    "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+    "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+    "year": 2020,
+    "doi_or_url": "https://doi.org/10.48550/arXiv.2005.09683"
+  },
+  "conflicting_claim": "Replacing the dot product of matrix factorization with an MLP-learned similarity (NCF/NeuMF) improves top-10 item recommendation on MovieLens and Pinterest.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Section 4.2, Figure 4: NeuMF achieves the best HR@10 and NDCG@10 on MovieLens and Pinterest, outperforming the MF baselines eALS and BPR by 4.5% and 4.9% on average. Section 4.4, Tables 3-4: adding more MLP hidden layers (MLP-0 to MLP-4) consistently improves HR@10 and NDCG@10.",
+  "evidence_b": "Section 3.1: uses Paper A's published datasets, splits and evaluation code. Section 3.3, Figure 2: a properly tuned dot-product MF outperforms MLP and NeuMF on both datasets, both metrics and all embedding dimensions but one. Section 3.4, Table 1: MF reaches HR@10 0.7294 vs 0.7093 for NeuMF on MovieLens and 0.8895 vs 0.8777 on Pinterest, although Paper A's numbers were selected at the best iteration on the test set.",
+  "explanation": "Paper A reports that learning the user-item interaction with an MLP outperforms matrix factorization's dot product, and that deeper MLPs help further. Paper B repeats Paper A's exact evaluation with a carefully tuned matrix factorization baseline and finds that the plain dot product performs better on all metrics and datasets. Paper B attributes the original gain to a poorly set up and unregularized MF baseline (GMF) and to Paper A's results being selected on the test set."
+}

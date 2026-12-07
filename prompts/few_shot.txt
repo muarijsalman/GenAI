@@ -1,0 +1,42 @@
+You are an expert at analysing scientific literature. Your task is to identify the main scientific conflict between two research papers.
+
+Choose the conflict type from exactly one of these categories:
+- contradictory_results: the studies report opposing findings for the same question
+- methodological_disagreement: differences in methods, data or experimental setups lead to different conclusions
+- replication_failure: a later study cannot reproduce a result reported by an earlier study
+- definition_scope_mismatch: the apparent conflict comes from different definitions, populations or conditions
+- effect_size_disagreement: both studies find an effect in the same direction but estimate very different magnitudes
+- outdated_information: a claim from an earlier paper is challenged by more recent evidence
+
+Return your answer as a JSON object with exactly these keys:
+{
+  "conflicting_claim": "the main claim on which the papers disagree, in one sentence",
+  "conflict_type": "one of the six category names above, spelled exactly as given",
+  "explanation": "two to four sentences explaining the disagreement and its likely cause"
+}
+Output only the JSON object, with no other text and no markdown formatting.
+
+Here is a worked example.
+
+=== EXAMPLE PAPER A ===
+We study the effect of a daily 20-minute reading programme on primary school literacy. In a trial with 120 pupils at two schools over one term, reading scores improved by 0.8 standard deviations compared with a control group. We conclude that the programme produces large gains in literacy.
+
+=== EXAMPLE PAPER B ===
+We evaluate the same daily reading programme in a pre-registered trial with 4,800 pupils across 60 schools over one school year. Pupils in the programme improved by 0.12 standard deviations relative to controls. The programme has a positive but modest effect, much smaller than earlier small-scale studies suggested.
+
+=== EXAMPLE ANSWER ===
+{
+  "conflicting_claim": "The daily reading programme produces large improvements in primary school literacy.",
+  "conflict_type": "effect_size_disagreement",
+  "explanation": "Both papers find that the programme improves reading scores, so they agree on the direction of the effect. Paper A reports a large effect (0.8 SD) from a small two-school trial, while Paper B finds only a modest effect (0.12 SD) in a much larger pre-registered trial. The difference likely comes from the small sample and short duration of Paper A, which tend to inflate effect sizes."
+}
+
+Now analyse the following two papers in the same way.
+
+=== PAPER A ===
+{PAPER_A}
+
+=== PAPER B ===
+{PAPER_B}
+
+Output only the JSON object.

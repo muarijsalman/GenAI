@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that attention weights do not provide meaningful explanations for model predictions, whereas Paper B argues that they can be used for explainability under proper definitions and experimental evaluations.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "The disagreement arises because Paper A relies on gradient-based correlation checks and alternative attention distributions to claim attention is uninformative, while Paper B challenges these assumptions by introducing alternative tests like uniform-weights baselines, variance calibration, and adversarial training protocols. Paper B demonstrates that with more rigorous experimental design and a clear definition of explanation, attention mechanisms can indeed offer valid insights into model behavior. Thus, differing methodologies and definitions of what constitutes an 'explanation' lead the two papers to opposite conclusions regarding the same research question."
+}

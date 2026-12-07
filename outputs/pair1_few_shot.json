@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Neural network-based collaborative filtering (NCF) using multi-layer perceptrons significantly outperforms traditional matrix factorization with dot products.",
+  "conflict_type": "replication_failure",
+  "explanation": "While Paper A claims that replacing the inner product with a multi-layer perceptron (MLP) yields superior recommendation performance, Paper B fails to reproduce these findings when using proper hyperparameter selection. Paper B demonstrates that a simple dot product substantially outperforms the MLP-based approach. The discrepancy stems from inadequate hyperparameter tuning in the original study rather than the theoretical superiority of neural architectures."
+}
